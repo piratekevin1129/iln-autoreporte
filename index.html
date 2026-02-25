@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto reporte</title>
+
+    <link href="assets/css/fonts.css" rel="stylesheet" type="text/css" />
+    <link href="assets/css/reset.css" rel="stylesheet" type="text/css" />
+    <link href="assets/css/loader.css" rel="stylesheet" type="text/css" />
+    <link href="assets/css/main.css" rel="stylesheet" type="text/css" />
+    <link href="assets/css/responsive.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    <div id="contenedor">
+        <div id="titulo">
+            <h1>Autoreporte de condiciones de trabajo SSTA</h1>
+        </div>
+        <div id="pasos-container">
+            <div id="paso-tray">
+                <div id="paso-line"></div>
+            </div>
+            <div class="pasos">
+                <div id="paso-1" class="paso active">
+                    <p>1</p>
+                </div>
+                <div id="paso-2" class="paso">
+                    <p>2</p>
+                </div>
+                <div id="paso-3" class="paso">
+                    <p>3</p>
+                </div>
+                <div id="paso-4" class="paso">
+                    <p>4</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="cartas-container" class="cartas-in">
+            <div id="carta-4" class="carta-container carta-hidden">
+                <div class="carta carta-critic">
+                    <div class="carta-row">
+                        <div class="row-dibujo">
+                            <img src="assets/images/foto4.png" />
+                            <p class="dibujo-tag">Riesgo crítico</p>
+                        </div>
+                    </div>
+                    <div class="carta-row">
+                        <div class="row-head">
+                            <h3>Análisis de riesgo</h3>
+                            <h2>Accidente</h2>
+                            <p>El evento no deseado se materializa. Hay daño físico a la persona o a la propiedad como resultado de la cadena de fallos anterior.</p>
+                        </div>
+                        <div class="row-foot">
+                            <div class="foot-tooltip">
+                                <div></div>
+                                <p><span>Acción Preventiva:</span> Atención inmediata y análisis de causa raíz requerido.</p>
+                            </div>
+
+                            <div class="foot-botones">
+                                <button type="button" class="boton-normal" onclick="clickAnterior()" onmouseover="overBtn()">
+                                    <span>←</span>
+                                    <span>Anterior</span>
+                                </button>
+                                <button type="button" class="boton-hidden">
+                                    <span>→</span>
+                                    <span>Siguiente</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="carta-3" class="carta-container carta-hidden">
+                <div class="carta carta-high">
+                    <div class="carta-row">
+                        <div class="row-dibujo">
+                            <img src="assets/images/foto3.png" />
+                            <p class="dibujo-tag">Riesgo alto</p>
+                        </div>
+                    </div>
+                    <div class="carta-row">
+                        <div class="row-head">
+                            <h3>Análisis de riesgo</h3>
+                            <h2>Incidente</h2>
+                            <p>¡Casi! Ocurre un evento inesperado que interrumpe el trabajo. No hubo lesiones, pero fue una advertencia clara de que algo está mal.</p>
+                        </div>
+                        <div class="row-foot">
+                            <div class="foot-tooltip">
+                                <div></div>
+                                <p><span>Acción Preventiva:</span> Reportar incidentes previene accidentes futuros.</p>
+                            </div>
+
+                            <div class="foot-botones">
+                                <button type="button" class="boton-normal" onclick="clickAnterior()" onmouseover="overBtn()">
+                                    <span>←</span>
+                                    <span>Anterior</span>
+                                </button>
+                                <button type="button" class="boton-normal" onclick="clickSiguiente()" onmouseover="overBtn()">
+                                    <span>→</span>
+                                    <span>Siguiente</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="carta-2" class="carta-container">
+                <div class="carta carta-mid">
+                    <div class="carta-row">
+                        <div class="row-dibujo">
+                            <img src="assets/images/foto2.png" />
+                            <p class="dibujo-tag">Riesgo medio</p>
+                        </div>
+                    </div>
+                    <div class="carta-row">
+                        <div class="row-head">
+                            <h3>Análisis de riesgo</h3>
+                            <h2>Acto Inseguro</h2>
+                            <p>El trabajador decide ignorar los protocolos. Realiza una maniobra sin el equipo de protección adecuado o en una postura incorrecta.</p>
+                        </div>
+                        <div class="row-foot">
+                            <div class="foot-tooltip">
+                                <div></div>
+                                <p><span>Acción Preventiva:</span> El comportamiento es la principal causa de accidentes. Detente y piensa.</p>
+                            </div>
+
+                            <div class="foot-botones">
+                                <button type="button" class="boton-normal" onclick="clickAnterior()" onmouseover="overBtn()">
+                                    <span>←</span>
+                                    <span>Anterior</span>
+                                </button>
+                                <button type="button" class="boton-normal" onclick="clickSiguiente()" onmouseover="overBtn()">
+                                    <span>→</span>
+                                    <span>Siguiente</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="carta-1" class="carta-container">
+                <div class="carta carta-low">
+                    <div class="carta-row">
+                        <div class="row-dibujo">
+                            <img src="assets/images/foto1.png" />
+                            <p class="dibujo-tag">Riesgo bajo</p>
+                        </div>
+                    </div>
+                    <div class="carta-row">
+                        <div class="row-head">
+                            <h3>Análisis de riesgo</h3>
+                            <h2>Condición Insegura</h2>
+                            <p>Observa el entorno. El área de trabajo presenta herramientas desordenadas y falta de señalización. El riesgo está latente en el ambiente antes de que nadie actúe.</p>
+                        </div>
+                        <div class="row-foot">
+                            <div class="foot-tooltip">
+                                <div></div>
+                                <p><span>Acción Preventiva:</span> El comportamiento es la principal causa de accidentes. Detente y piensa.</p>
+                            </div>
+
+                            <div class="foot-botones">
+                                <button type="button" class="boton-hidden">
+                                    <span>←</span>
+                                    <span>Anterior</span>
+                                </button>
+                                <button type="button" class="boton-normal" onclick="clickSiguiente()" onmouseover="overBtn()">
+                                    <span>→</span>
+                                    <span>Siguiente</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="loader" class="loader-on">
+        <div id="loader-img">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                <path fill="#999999" d="M286.7 96.1C291.7 113 282.1 130.9 265.2 135.9C185.9 159.5 128.1 233 128.1 320C128.1 426 214.1 512 320.1 512C426.1 512 512.1 426 512.1 320C512.1 233.1 454.3 159.6 375 135.9C358.1 130.9 348.4 113 353.5 96.1C358.6 79.2 376.4 69.5 393.3 74.6C498.9 106.1 576 204 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320C64 204 141.1 106.1 246.9 74.6C263.8 69.6 281.7 79.2 286.7 96.1z" />
+            </svg>
+        </div>
+        <div id="loader-bar">
+            <div id="loader-bar2"></div>
+        </div>
+    </div>
+
+    <script src="assets/scripts/loader.js"></script>
+    <script src="assets/scripts/main.js"></script>
+
+    <script>
+        var over_mp3 = null;
+        var carta_mp3 = null;
+
+        var intro_mp3 = null;
+        var audio1_mp3 = null;
+        var audio2_mp3 = null;
+        var audio3_mp3 = null;
+        var audio4_mp3 = null;
+        var audios_data = [];
+
+        window.onload = function(){
+            loadTrack({src: 'assets/sounds/click.mp3', callBack: function(data){
+                over_mp3 = data
+                checkAudios(true)
+            }})
+            loadTrack({src: 'assets/sounds/carta.mp3', callBack: function(data){
+                carta_mp3 = data
+                checkAudios(true)
+            }})
+            loadTrack({src: 'assets/audios/intro.mp3', callBack: function(data){
+                intro_mp3 = data
+                checkAudios(true)
+            }})
+            loadTrack({src: 'assets/audios/1.mp3', callBack: function(data){
+                audio1_mp3 = data
+                checkAudios(true)
+            }})
+            loadTrack({src: 'assets/audios/2.mp3', callBack: function(data){
+                audio2_mp3 = data
+                checkAudios(true)
+            }})
+            loadTrack({src: 'assets/audios/3.mp3', callBack: function(data){
+                audio3_mp3 = data
+                checkAudios(true)
+            }})
+            loadTrack({src: 'assets/audios/4.mp3', callBack: function(data){
+                audio4_mp3 = data
+                checkAudios(true)
+            }})
+        }
+
+        function comenzarJuego(){
+            audios_data = [audio1_mp3,audio2_mp3,audio3_mp3,audio4_mp3]                
+
+            unsetLoader()
+            intro_mp3.onended = function(){
+                global_audio = audios_data[0]
+                global_audio.currentTime = 0
+                global_audio.play()
+                //console.log(global_audio)
+            }
+            intro_mp3.play()
+
+        }
+    </script>
+</body>
+</html>
